@@ -35,6 +35,18 @@
       ],
       "versions": [
         {
+          "version": "0.4.2",
+          "publishTimestamp": 1797096932,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AMindFlow/dsh-fleetseek.git",
+            "commit": "24b6dfd49b925544f9f693b7e1e4b757146e4d2f"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.4.1",
           "publishTimestamp": 1796966393,
           "source": {
